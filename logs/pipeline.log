@@ -1,0 +1,77 @@
+2026-12-02 11:50:11 | INFO | Initialized NLP backend: PyTorch + HuggingFace (dslim/bert-base-NER) on CPU
+2026-12-02 11:59:42 | INFO | Parsed resume (1240 chars) | skills=6 | ner_entities=24 | latency=442.54ms
+2026-12-02 12:00:06 | INFO | Parsed resume (1240 chars) | skills=6 | ner_entities=24 | latency=412.01ms
+2026-12-02 12:00:11 | INFO | Parsed resume (1240 chars) | skills=6 | ner_entities=24 | latency=385.10ms
+2026-12-02 12:00:17 | INFO | Parsed resume (1240 chars) | skills=6 | ner_entities=24 | latency=386.93ms
+2026-12-02 12:00:22 | INFO | Parsed resume (1240 chars) | skills=6 | ner_entities=24 | latency=392.92ms
+2026-12-02 12:00:40 | INFO | Parsed resume (1240 chars) | skills=6 | ner_entities=24 | latency=416.60ms
+2026-12-02 12:02:07 | INFO | Parsed resume (1240 chars) | skills=6 | ner_entities=24 | latency=531.70ms
+2026-12-02 12:04:26 | INFO | Batch evaluation complete | n=195 | micro_P=0.595 | micro_R=1.000 | micro_F1=0.746 | throughput=50.25 res/s
+2026-12-02 12:06:17 | INFO | Parsed resume (1622 chars) | skills=4 | ner_entities=20 | latency=400.92ms
+2026-12-02 12:06:17 | INFO | Parsed resume (1240 chars) | skills=6 | ner_entities=24 | latency=270.92ms
+2026-12-02 12:06:18 | INFO | Parsed resume (4264 chars) | skills=1 | ner_entities=36 | latency=721.58ms
+2026-12-02 12:06:19 | INFO | Parsed resume (8384 chars) | skills=2 | ner_entities=40 | latency=699.58ms
+2026-12-02 12:06:19 | INFO | Parsed resume (2933 chars) | skills=5 | ner_entities=59 | latency=719.16ms
+2026-12-02 12:06:20 | INFO | Parsed resume (2875 chars) | skills=13 | ner_entities=48 | latency=512.14ms
+2026-12-02 12:06:20 | INFO | Parsed resume (5746 chars) | skills=1 | ner_entities=23 | latency=715.60ms
+2026-12-02 12:06:21 | INFO | Parsed resume (2083 chars) | skills=2 | ner_entities=30 | latency=413.53ms
+2026-12-02 12:06:21 | INFO | Parsed resume (1721 chars) | skills=0 | ner_entities=24 | latency=332.56ms
+2026-12-02 12:06:22 | INFO | Parsed resume (4908 chars) | skills=8 | ner_entities=63 | latency=839.38ms
+2026-12-02 12:06:22 | INFO | Parsed resume (657 chars) | skills=0 | ner_entities=12 | latency=166.57ms
+2026-12-02 12:06:23 | INFO | Parsed resume (2479 chars) | skills=0 | ner_entities=16 | latency=396.13ms
+2026-12-02 12:06:23 | INFO | Parsed resume (1592 chars) | skills=1 | ner_entities=16 | latency=329.43ms
+2026-12-02 12:06:23 | INFO | Parsed resume (2123 chars) | skills=0 | ner_entities=15 | latency=426.96ms
+2026-12-02 12:06:24 | INFO | Parsed resume (1613 chars) | skills=0 | ner_entities=17 | latency=325.67ms
+2026-12-02 12:06:24 | INFO | Parsed resume (2006 chars) | skills=1 | ner_entities=15 | latency=383.42ms
+2026-12-02 12:06:25 | INFO | Parsed resume (12205 chars) | skills=7 | ner_entities=68 | latency=807.82ms
+2026-12-02 12:06:26 | INFO | Parsed resume (4723 chars) | skills=9 | ner_entities=48 | latency=753.29ms
+2026-12-02 12:06:26 | INFO | Parsed resume (2470 chars) | skills=3 | ner_entities=28 | latency=505.22ms
+2026-12-02 12:06:27 | INFO | Parsed resume (6543 chars) | skills=7 | ner_entities=41 | latency=812.95ms
+2026-12-02 12:06:27 | INFO | Parsed resume (1789 chars) | skills=5 | ner_entities=32 | latency=394.57ms
+2026-12-02 12:06:28 | INFO | Parsed resume (5203 chars) | skills=1 | ner_entities=39 | latency=737.06ms
+2026-12-02 12:06:29 | INFO | Parsed resume (2573 chars) | skills=11 | ner_entities=53 | latency=470.82ms
+2026-12-02 12:06:29 | INFO | Parsed resume (4850 chars) | skills=2 | ner_entities=50 | latency=713.86ms
+2026-12-02 12:06:30 | INFO | Parsed resume (2173 chars) | skills=7 | ner_entities=38 | latency=438.55ms
+2026-12-02 12:06:30 | INFO | Parsed resume (1735 chars) | skills=1 | ner_entities=24 | latency=342.61ms
+2026-12-02 12:06:31 | INFO | Parsed resume (5514 chars) | skills=0 | ner_entities=31 | latency=780.95ms
+2026-12-02 12:06:31 | INFO | Parsed resume (3067 chars) | skills=0 | ner_entities=24 | latency=543.34ms
+2026-12-02 12:06:32 | INFO | Parsed resume (2179 chars) | skills=0 | ner_entities=39 | latency=463.70ms
+2026-12-02 12:06:33 | INFO | Parsed resume (7991 chars) | skills=7 | ner_entities=56 | latency=742.82ms
+2026-12-02 12:06:33 | INFO | Batch evaluation complete | n=30 | micro_P=0.606 | micro_R=1.000 | micro_F1=0.754 | throughput=1.85 res/s
+2026-12-02 12:07:06 | INFO | Parsed resume (1622 chars) | skills=4 | ner_entities=20 | latency=410.95ms
+2026-12-02 12:14:14 | INFO | Batch evaluation complete | n=50 | micro_P=0.667 | micro_R=1.000 | micro_F1=0.800 | throughput=45.48 res/s
+2026-12-02 14:59:11 | INFO | Initialized NLP backend: PyTorch + HuggingFace (dslim/bert-base-NER) on CPU
+2026-12-02 14:59:57 | INFO | Parsed resume (1622 chars) | skills=4 | ner_entities=20 | latency=501.94ms
+2026-12-02 15:03:53 | INFO | Batch evaluation complete | n=195 | micro_P=0.595 | micro_R=1.000 | micro_F1=0.746 | throughput=51.86 res/s
+2026-12-02 15:04:56 | INFO | Parsed resume (1622 chars) | skills=4 | ner_entities=20 | latency=470.26ms
+2026-12-02 15:04:56 | INFO | Parsed resume (1240 chars) | skills=6 | ner_entities=24 | latency=301.12ms
+2026-12-02 15:04:57 | INFO | Parsed resume (4264 chars) | skills=1 | ner_entities=36 | latency=731.23ms
+2026-12-02 15:04:58 | INFO | Parsed resume (8384 chars) | skills=2 | ner_entities=40 | latency=674.82ms
+2026-12-02 15:04:58 | INFO | Parsed resume (2933 chars) | skills=5 | ner_entities=59 | latency=752.32ms
+2026-12-02 15:04:59 | INFO | Parsed resume (2875 chars) | skills=13 | ner_entities=48 | latency=514.54ms
+2026-12-02 15:05:00 | INFO | Parsed resume (5746 chars) | skills=1 | ner_entities=23 | latency=720.56ms
+2026-12-02 15:05:00 | INFO | Parsed resume (2083 chars) | skills=2 | ner_entities=30 | latency=437.79ms
+2026-12-02 15:05:00 | INFO | Parsed resume (1721 chars) | skills=0 | ner_entities=24 | latency=352.29ms
+2026-12-02 15:05:01 | INFO | Parsed resume (4908 chars) | skills=8 | ner_entities=63 | latency=827.75ms
+2026-12-02 15:05:01 | INFO | Parsed resume (657 chars) | skills=0 | ner_entities=12 | latency=165.23ms
+2026-12-02 15:05:02 | INFO | Parsed resume (2479 chars) | skills=0 | ner_entities=16 | latency=395.90ms
+2026-12-02 15:05:02 | INFO | Parsed resume (1592 chars) | skills=1 | ner_entities=16 | latency=326.91ms
+2026-12-02 15:05:03 | INFO | Parsed resume (2123 chars) | skills=0 | ner_entities=15 | latency=429.37ms
+2026-12-02 15:05:03 | INFO | Parsed resume (1613 chars) | skills=0 | ner_entities=17 | latency=330.20ms
+2026-12-02 15:05:03 | INFO | Parsed resume (2006 chars) | skills=1 | ner_entities=15 | latency=392.97ms
+2026-12-02 15:05:04 | INFO | Parsed resume (12205 chars) | skills=7 | ner_entities=68 | latency=817.27ms
+2026-12-02 15:05:05 | INFO | Parsed resume (4723 chars) | skills=9 | ner_entities=48 | latency=751.45ms
+2026-12-02 15:05:05 | INFO | Parsed resume (2470 chars) | skills=3 | ner_entities=28 | latency=461.40ms
+2026-12-02 15:05:06 | INFO | Parsed resume (6543 chars) | skills=7 | ner_entities=41 | latency=759.81ms
+2026-12-02 15:05:06 | INFO | Parsed resume (1789 chars) | skills=5 | ner_entities=32 | latency=389.08ms
+2026-12-02 15:05:07 | INFO | Parsed resume (5203 chars) | skills=1 | ner_entities=39 | latency=738.92ms
+2026-12-02 15:05:08 | INFO | Parsed resume (2573 chars) | skills=11 | ner_entities=53 | latency=474.19ms
+2026-12-02 15:05:08 | INFO | Parsed resume (4850 chars) | skills=2 | ner_entities=50 | latency=709.66ms
+2026-12-02 15:05:09 | INFO | Parsed resume (2173 chars) | skills=7 | ner_entities=38 | latency=436.50ms
+2026-12-02 15:05:09 | INFO | Parsed resume (1735 chars) | skills=1 | ner_entities=24 | latency=345.22ms
+2026-12-02 15:05:10 | INFO | Parsed resume (5514 chars) | skills=0 | ner_entities=31 | latency=768.85ms
+2026-12-02 15:05:10 | INFO | Parsed resume (3067 chars) | skills=0 | ner_entities=24 | latency=550.41ms
+2026-12-02 15:05:11 | INFO | Parsed resume (2179 chars) | skills=0 | ner_entities=39 | latency=470.99ms
+2026-12-02 15:05:12 | INFO | Parsed resume (7991 chars) | skills=7 | ner_entities=56 | latency=734.56ms
+2026-12-02 15:05:12 | INFO | Batch evaluation complete | n=30 | micro_P=0.606 | micro_R=1.000 | micro_F1=0.754 | throughput=1.84 res/s
+2026-12-02 15:06:08 | INFO | Batch evaluation complete | n=50 | micro_P=0.667 | micro_R=1.000 | micro_F1=0.800 | throughput=49.35 res/s

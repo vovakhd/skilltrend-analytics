@@ -1,0 +1,260 @@
+[
+  {
+    "id": "RES-001",
+    "role": "Senior Data Scientist",
+    "text": "Alex Kovalenko | alex.kovalenko@gmail.com | +380 67 123 45 67 | https://linkedin.com/in/akovalenko\nSummary: Senior Data Scientist with 5 years of experience in machine learning, NLP, and big data analytics.\nSkills: Python, PyTorch, HuggingFace, Scikit-Learn, Pandas, NumPy, SQL, AWS, Docker, Git.\nExperience: Built resume parsing pipelines using BERT transformers and deployed inference endpoints on AWS SageMaker.",
+    "ground_truth_skills": [
+      "Python",
+      "PyTorch",
+      "HuggingFace",
+      "Scikit-Learn",
+      "Pandas",
+      "NumPy",
+      "SQL",
+      "AWS",
+      "Docker",
+      "Git",
+      "Machine Learning",
+      "NLP",
+      "BERT",
+      "SageMaker"
+    ]
+  },
+  {
+    "id": "RES-002",
+    "role": "Big Data Engineer",
+    "text": "Olena Savchenko | o.savchenko@ukr.net | +380 50 987 65 43\nBig Data Engineer specializing in distributed ETL pipelines and cloud data lakes.\nCore stack: Python, Apache Spark, PySpark, Kafka, AWS, Amazon S3, Redshift, SQL, Airflow, Docker, Kubernetes.\nDesigned streaming clickstream ingestion pipelines processing 10M+ events per day.",
+    "ground_truth_skills": [
+      "Python",
+      "Apache Spark",
+      "PySpark",
+      "Kafka",
+      "AWS",
+      "S3",
+      "Redshift",
+      "SQL",
+      "Airflow",
+      "Docker",
+      "Kubernetes",
+      "ETL"
+    ]
+  },
+  {
+    "id": "RES-003",
+    "role": "Backend Python Developer",
+    "text": "Dmytro Bondar | dmytro.bondar@proton.me | github.com/dbondar\nBackend Engineer focused on high-load REST APIs and microservices.\nTechnical Skills: Python, FastAPI, Django, PostgreSQL, Redis, NoSQL, Docker, AWS, Linux, Git, CI/CD.\nBuilt asynchronous resume upload microservices integrated with S3 and PostgreSQL.",
+    "ground_truth_skills": [
+      "Python",
+      "FastAPI",
+      "Django",
+      "PostgreSQL",
+      "Redis",
+      "NoSQL",
+      "Docker",
+      "AWS",
+      "Linux",
+      "Git",
+      "CI/CD",
+      "S3",
+      "REST API"
+    ]
+  },
+  {
+    "id": "RES-004",
+    "role": "Computer Vision & ML Engineer",
+    "text": "Iryna Melnyk | iryna.ml@gmail.com | +380 93 456 78 90\nML Engineer with focus on Computer Vision, OCR, and deep learning.\nSkills: Python, PyTorch, OpenCV, TensorFlow, Deep Learning, Computer Vision, Docker, AWS, NumPy, Git.\nDeveloped document OCR extraction systems and object detection models in production.",
+    "ground_truth_skills": [
+      "Python",
+      "PyTorch",
+      "OpenCV",
+      "TensorFlow",
+      "Deep Learning",
+      "Computer Vision",
+      "Docker",
+      "AWS",
+      "NumPy",
+      "Git",
+      "OCR"
+    ]
+  },
+  {
+    "id": "RES-005",
+    "role": "Data Analyst",
+    "text": "Maksym Shevchenko | m.shevchenko@outlook.com\nData Analyst experienced in business intelligence, salary benchmarking, and A/B testing.\nTools: SQL, Python, Pandas, Tableau, Power BI, Excel, PostgreSQL, BigQuery, Streamlit.\nCreated interactive market trend dashboards for HR and executive leadership.",
+    "ground_truth_skills": [
+      "SQL",
+      "Python",
+      "Pandas",
+      "Tableau",
+      "Power BI",
+      "Excel",
+      "PostgreSQL",
+      "BigQuery",
+      "Streamlit"
+    ]
+  },
+  {
+    "id": "RES-006",
+    "role": "Cloud & DevOps Engineer",
+    "text": "Taras Petrenko | taras.devops@gmail.com | +380 63 222 33 44\nAWS Certified DevOps Engineer focused on cloud security, VPC networking, and IaC.\nStack: AWS, Terraform, Docker, Kubernetes, Linux, CI/CD, Git, Python, Bash, CloudFormation.\nManaged ECS Fargate clusters, IAM policies, and KMS encryption for GDPR-compliant platforms.",
+    "ground_truth_skills": [
+      "AWS",
+      "Terraform",
+      "Docker",
+      "Kubernetes",
+      "Linux",
+      "CI/CD",
+      "Git",
+      "Python",
+      "Bash",
+      "ECS"
+    ]
+  },
+  {
+    "id": "RES-007",
+    "role": "NLP Research Engineer",
+    "text": "Kateryna Lysenko | k.lysenko@kpi.ua | https://github.com/klysenko\nNLP Engineer working on Named Entity Recognition (NER) and Large Language Models.\nExpertise: Python, PyTorch, HuggingFace, Transformers, NLP, BERT, spaCy, Scikit-Learn, FastAPI, Docker.\nFine-tuned RoBERTa models for skill extraction achieving 0.89 F1-score.",
+    "ground_truth_skills": [
+      "Python",
+      "PyTorch",
+      "HuggingFace",
+      "NLP",
+      "BERT",
+      "spaCy",
+      "Scikit-Learn",
+      "FastAPI",
+      "Docker",
+      "RoBERTa"
+    ]
+  },
+  {
+    "id": "RES-008",
+    "role": "Full-Stack JavaScript Developer",
+    "text": "Andrii Moroz | andrii.moroz@gmail.com | +380 97 555 11 22\nFull-Stack Developer building analytical web portals and SaaS dashboards.\nTechnologies: JavaScript, TypeScript, React, Node.js, PostgreSQL, MongoDB, Docker, Git, REST API.\nIntegrated B2B data APIs into React frontend applications.",
+    "ground_truth_skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Node.js",
+      "PostgreSQL",
+      "MongoDB",
+      "Docker",
+      "Git",
+      "REST API"
+    ]
+  },
+  {
+    "id": "RES-009",
+    "role": "Java Backend Engineer",
+    "text": "Bohdan Kravchenko | b.kravchenko@gmail.com\nSenior Java Developer with experience in enterprise systems and event-driven architecture.\nSkills: Java, Spring Boot, Kafka, PostgreSQL, MongoDB, Docker, Kubernetes, AWS, Git, SQL.\nArchitected high-throughput billing and subscription microservices.",
+    "ground_truth_skills": [
+      "Java",
+      "Spring Boot",
+      "Kafka",
+      "PostgreSQL",
+      "MongoDB",
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "Git",
+      "SQL"
+    ]
+  },
+  {
+    "id": "RES-010",
+    "role": "GCP Data Architect",
+    "text": "Yuliia Tkachenko | y.tkachenko@company.io | +380 66 777 88 99\nCloud Data Architect experienced with Google Cloud Platform and serverless analytics.\nSkills: GCP, BigQuery, Apache Spark, Python, SQL, Airflow, Terraform, Docker, ETL.\nMigrated legacy relational warehouses to BigQuery and Cloud Storage.",
+    "ground_truth_skills": [
+      "GCP",
+      "BigQuery",
+      "Apache Spark",
+      "Python",
+      "SQL",
+      "Airflow",
+      "Terraform",
+      "Docker",
+      "ETL"
+    ]
+  },
+  {
+    "id": "RES-011",
+    "role": "MLOps Engineer",
+    "text": "Roman Sydorenko | roman.syd@gmail.com\nMLOps Engineer bridging data science and production cloud infrastructure.\nCore Skills: Python, PyTorch, Docker, Kubernetes, AWS, SageMaker, MLflow, CI/CD, Terraform, Linux, Git.\nAutomated model training, evaluation, and asynchronous inference deployments.",
+    "ground_truth_skills": [
+      "Python",
+      "PyTorch",
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "SageMaker",
+      "MLflow",
+      "CI/CD",
+      "Terraform",
+      "Linux",
+      "Git"
+    ]
+  },
+  {
+    "id": "RES-012",
+    "role": "Junior Python / Data Intern",
+    "text": "Sofia Polishchuk | sofia.p@ukr.net | +380 99 111 22 33\nApplied Mathematics student interested in Data Science and Machine Learning.\nSkills: Python, Pandas, NumPy, Scikit-Learn, SQL, Git, Streamlit, Machine Learning.\nCompleted coursework in clustering, anomaly detection, and interactive web dashboards.",
+    "ground_truth_skills": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Scikit-Learn",
+      "SQL",
+      "Git",
+      "Streamlit",
+      "Machine Learning"
+    ]
+  },
+  {
+    "id": "RES-013",
+    "role": "Analytics Engineer",
+    "text": "Vladyslav Koval | v.koval@data.ua\nAnalytics Engineer focused on data modeling, quality testing, and modern data stacks.\nSkills: SQL, dbt, Python, Snowflake, Redshift, BigQuery, Airflow, Git, Power BI, ETL.\nBuilt dimensional data marts for recruitment funnels and MRR tracking.",
+    "ground_truth_skills": [
+      "SQL",
+      "dbt",
+      "Python",
+      "Snowflake",
+      "Redshift",
+      "BigQuery",
+      "Airflow",
+      "Git",
+      "Power BI",
+      "ETL"
+    ]
+  },
+  {
+    "id": "RES-014",
+    "role": "C++ / Systems & ML Developer",
+    "text": "Denys Hrytsenko | denys.cpp@gmail.com | +380 68 333 44 55\nSystems Engineer working on high-performance inference engines and computer vision.\nStack: C++, Python, PyTorch, OpenCV, Linux, Docker, Git, Computer Vision, Deep Learning.\nOptimized neural network latency for real-time video and document processing.",
+    "ground_truth_skills": [
+      "C++",
+      "Python",
+      "PyTorch",
+      "OpenCV",
+      "Linux",
+      "Docker",
+      "Git",
+      "Computer Vision",
+      "Deep Learning"
+    ]
+  },
+  {
+    "id": "RES-015",
+    "role": "Data Governance & Security Specialist",
+    "text": "Natalia Boiko | n.boiko@sec.ua | https://linkedin.com/in/nboiko\nData Governance & Cloud Security Analyst specializing in GDPR compliance and PII protection.\nSkills: AWS, SQL, Python, GDPR, Data Governance, Linux, Redshift, S3.\nImplemented AWS Macie PII discovery, KMS encryption, and automated retention policies.",
+    "ground_truth_skills": [
+      "AWS",
+      "SQL",
+      "Python",
+      "GDPR",
+      "Data Governance",
+      "Linux",
+      "Redshift",
+      "S3"
+    ]
+  }
+]
